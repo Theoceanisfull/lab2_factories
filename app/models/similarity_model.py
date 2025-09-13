@@ -15,6 +15,7 @@ class EmailClassifierModel:
         data_file = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(__file__))), 'data', 'topic_keywords.json')
         with open(data_file, 'r') as f:
             return json.load(f)
+
     
     def predict(self, features: Dict[str, Any]) -> str:
         """Classify email into one of the topics using feature similarity"""

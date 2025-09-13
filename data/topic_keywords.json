@@ -13,5 +13,17 @@
   },
   "support": {
     "description": "Customer support, help requests, and technical issues"
+  },
+  "American Football": {
+    "description": "Emails related to American football including game schedules, NFL, NCAA, scores, team updates, player news, and events"
+  },
+  "Data Science": {
+    "description": "Emails related to data science including analytics updates, machine learning projects, research articles, code snippets, and technical discussions"
+  },
+  "travel": {
+    "description": "Emails about travel typically include details related to planning, booking, or discussing trips. They may contain information such as destinations, itineraries, flight or train schedules, hotel reservations, rental cars, packing lists, travel expenses, conference or event travel logistics, or vacation plans. These emails can also include confirmations, ticket attachments, visa requirements, and communication about changes, cancellations, or delays."
+  },
+  "automotive": {
+    "description": "Emails about automotive typically involve vehicles, transportation, or car-related services. They may include topics such as vehicle purchases or sales, maintenance and repair appointments, dealership promotions, insurance and registration details, warranty information, recall notices, fuel and mileage reports, or discussions about driving, road conditions, and car rentals. These emails can also cover company fleet management, automotive financing, or updates on new vehicle models and features."
   }
 }
